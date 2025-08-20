@@ -1,0 +1,26 @@
+[project]
+name = "research-semantic-search"
+version = "0.1.0"
+description = "Multi-model semantic search system with PostgreSQL and pgvector"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "psycopg2-binary>=2.9.0",
+    "pgvector>=0.2.0",
+    "openai>=1.0.0",
+    "google-generativeai>=0.3.0",
+    "cohere>=4.0.0",
+    "voyageai>=0.2.0",
+    "sentence-transformers>=2.2.0",
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "python-dotenv>=1.0.0",
+    "asyncio",
+    "asyncpg>=0.29.0",
+    "prompt_toolkit>=3.0.0",
+    "rich>=13.0.0",
+    "pandas>=2.0.0",
+]
+
+[project.scripts]
+search = "main:main"
